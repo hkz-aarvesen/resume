@@ -29,7 +29,7 @@ function mkvirtualenv() {
       envname=$( basename $( pwd -P ) )
   fi
 
-  env=$WORKON_HOME/$1
+  env=$WORKON_HOME/$envname
 
   if [ -d $env ] ; then
     echo Error: environment $env already exists
@@ -38,32 +38,71 @@ function mkvirtualenv() {
   fi
 }
 
-function workon() {
-  local env
-  local envname=$1
+function find_parent_env() {
+    local search=$1
+    local current
+    local found
 
-  if [[ "$envname" == "." ]] ; then
+    while :
+    do
+        current=$(basename "$search")
+        search=$(dirname "$search")
+
+        if [[ "$current" == "$USER" || "$current" == "dev" || "$current" == "" ]] ; then
+            current=""
+            break
+        fi
+
+        env=$WORKON_HOME/$current
+        if [ -d "$env" ] ; then
+            break
+        fi
+    done
+    echo "$current"
+}
+
+function workon() {
+  local envname=$1
+  local isdot=0
+  local env
+
+  if [[ "$envname" == "." ]]; then
+      isdot=1
       envname=$( basename $( pwd -P ) )
   fi
 
   env=$WORKON_HOME/$envname
 
-  if [ ! -d $env ] ; then
-    echo Error: environment $env not found
-    read -p "Would you like to create it? [y/n] " create
+  if [ -d $env ] ; then
+    source $env/bin/activate
+  else
+    echo "Error: environment '$env' not found"
+    if [[ $isdot == 1 ]] ; then
+      # I want to recurse upwards.
+      # as a hack, stop when you hit an environment that equals $USER or "dev"
+      local parent=$(find_parent_env $( dirname $(pwd - p) ) )
+      if [[ ! -z "$parent" ]] ; then
+          echo "... but found parent env '$parent'."
+          read -p "Would you like to source '$parent'? [y/n] " create
+          if [[ "$create" == "y" || "$create" == "Y" ]] ; then
+              workon $parent
+              return
+          fi
+      fi
+    fi
+    read -p "Would you like to create '$env'? [y/n] " create
     if [[ "$create" == "y" || "$create" == "Y" ]] ; then
         mkvirtualenv $envname
         workon $envname
     fi
-  else
-    source $env/bin/activate
   fi
 }
 
 export -f workon
 export -f mkvirtualenv
 
-# add our code.  NB we use $HOME rather than ~
+# add our code
+# NB we use $HOME rather than ~
 # https://superuser.com/questions/1436279/linux-command-which-doesnt-locate-executable-files-on-nfs-path-under-ubuntu
 export PATH="$PATH:$HOME/bin"
 
