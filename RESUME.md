@@ -17,10 +17,13 @@ I communicate effectively on a business as well as a technical level. I view cod
 _I take my retirement in installments, whenever I can afford it._ - Travis McGee
 
 - Wrote a novel (_The Hammondale Forest Lab_, currently unpublished)
-- Got in shape: lost 40 pounds, ton of physical therapy, went back to the gym
-- Went to the Electric Daisy Carnival
+- Got in shape: lost weight, ton of physical therapy, went back to the gym, back to 5k running
+- Went to the Electric Daisy Carnival and Concourse Project
 - Went to my fiftieth state (shoutout Muskegon, MI)
-- Learned calculus $F(x) = \int_a^x f(t)\ dt$
+- Got open water certified, but scuba wasn't really my thing
+- Took a drawing class, but art class wasn't really my thing
+- Earned an associate's of math (straight A's!)
+- Read a ton of books
 
 **January 2015 - July 2023: WP Engine**\
 **Senior Staff Engineer, Engineering Manager, Principal Engineer**

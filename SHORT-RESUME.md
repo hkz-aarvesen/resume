@@ -141,7 +141,11 @@ Engineering leader who speaks both human and computer.
 
 Bachelor in Philosophy\
 University of Texas at Austin\
-With High, Special, and Departmental Honors
+Magna Cum Laude
+
+Associate of Science in Math\
+Austin Community College\
+Chancellor's Award (4.0)
 
 ## Contact
 
