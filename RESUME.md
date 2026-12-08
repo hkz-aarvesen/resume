@@ -23,6 +23,7 @@ _I take my retirement in installments, whenever I can afford it._ - Travis McGee
 - Got open water certified, but scuba wasn't really my thing
 - Took a drawing class, but art class wasn't really my thing
 - Earned an associate's of math (straight A's!)
+- Worked through [CMU's "Modern AI" course](https://modernaicourse.org/)
 - Read a ton of books
 
 **January 2015 - July 2023: WP Engine**\
