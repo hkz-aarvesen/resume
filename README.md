@@ -4,7 +4,13 @@
 
 As of January 2021, I was working on migrating 10,000 hosts to Kubernetes and rolling TLS certificates.
 
-In the past have done
+People experience includes
+- Team leadership
+- Complex delivery
+- People management
+- Comfortable with public speaking for an audience of 1,000
+
+Technical experience includes
 
 - AWS and GCP
 - Docker and more docker
