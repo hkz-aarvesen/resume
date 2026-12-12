@@ -6,7 +6,7 @@ As of January 2021, I was working on migrating 10,000 hosts to Kubernetes and ro
 
 People experience includes
 - Team leadership
-- Complex delivery
+- Running effective meetings
 - People management
 - Comfortable with public speaking for an audience of 1,000
 
