@@ -139,13 +139,11 @@ Engineering leader who speaks both human and computer.
 - File Maker Pro (!)
 ### Education
 
-Bachelor in Philosophy\
 University of Texas at Austin\
-Magna Cum Laude
+BA in Philosophy, _magna cum laude_
 
-Associate of Science in Math\
 Austin Community College\
-Chancellor's Award (4.0)
+AAS in Math, Chancellor's Award (4.0)
 
 ## Contact
 

@@ -2,8 +2,8 @@
 
 ### Education
 
-University of Texas at Austin\
-BA in Philosophy with High, Special, and Departmental Honors
+BA in Philosophy, UT Austin, _magna cum laude_
+AAS in Math, ACC, Chancellor's Award
 
 ### Relevant Technical Skills
 UNIX hack, cloud native, past perl guru, former Java expert, versed in C and shell scripting. Conversant in numerous languages of various strengths and types: VB, awk, sql, html, javascript, ruby, groovy, python, golang, php, more. I easily pick up new languages and technology. My editor of choice is still vi.
@@ -17,24 +17,25 @@ I communicate effectively on a business as well as a technical level. I view cod
 _I take my retirement in installments, whenever I can afford it._ - Travis McGee
 
 - Wrote a novel (_The Hammondale Forest Lab_, currently unpublished)
-- Got in shape: lost weight, ton of physical therapy, went back to the gym, back to 5k running
+- Got in shape
+- Read a ton of books
 - Went to the Electric Daisy Carnival and Concourse Project
 - Went to my fiftieth state (shoutout Muskegon, MI)
-- Got open water certified, but scuba wasn't really my thing
-- Took a drawing class, but art class wasn't really my thing
 - Earned an associate's of math (straight A's!)
 - Worked through [CMU's "Modern AI" course](https://modernaicourse.org/)
-- Read a ton of books
+- Got open water certified, but scuba wasn't really my thing
+- Took a drawing class, but art class wasn't really my thing
+- Starting roller skating again, turns out that is my thing
 
 **January 2015 - July 2023: WP Engine**\
-**Senior Staff Engineer, Engineering Manager, Principal Engineer**
+**Engineering Manager, Principal Engineer**
 
 
 WPEngine is the pre-eminent managed WordPress host.  Application stack is hosted 100% in the cloud, mainly at AWS and GCP.  Each year I worked on something different: the php API and billing migration, AWS infrastructure and clusters, Rails front end hosted on Heroku, golang SSH backend in Kubernetes, managing two teams that worked on the PHP and the WordPress stack, and most recently on the SRE team.
 
 WPEngine is where I became interested in running great teams.  What could I do to make my team better, and to measure my success by my teams’ successes?  How could I ensure that not only myself but my whole team was delivering?
 
-I set out to make the workplace be the kind of place I wanted to be at.  I took over the bi-weekly staff meeting and changed it into a late night show format. I organized Chaos Weeks to practice chaos engineering.  I organized and taught a section of an R&D new employee orientation.  I organized events around fixing our monolith (“Nasboxxening Days”).  I re-organized our Hackathon presentations to run smoothly.  I strove to have a greater impact than the delivery of code by a single person.  I wanted to be a force multiplier.
+I set out to make the workplace be the kind of place I wanted to be at.  I took over the bi-weekly staff meeting and changed it into a late night show format. I organized Chaos Weeks to practice engineering when things go wrong.  I organized and taught a section of an R&D new employee orientation.  I organized events around fixing our monolith (“Nasboxxening Days”).  I re-organized our Hackathon presentations to run smoothly.  I strove to have a greater impact than the delivery of code by a single person.  I wanted to be a force multiplier.
 
 **July 2013 – January 2015 : MyDocket**\
 **Principal Developer**
