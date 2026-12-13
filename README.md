@@ -2,7 +2,7 @@
 
 30+ years experience.
 
-As of January 2021, I was working on migrating 10,000 hosts to Kubernetes and rolling TLS certificates.
+Most recently working on migrating 10,000 hosts to Kubernetes and rolling TLS certificates.
 
 People experience includes
 - Team leadership
